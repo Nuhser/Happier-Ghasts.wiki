@@ -2,8 +2,8 @@
 
 This data pack adds multiple enchantments which can be applied to Happy Ghast harnesses.
 
-<img width="40%" alt="Harness in Enchanting Table" src="https://github.com/user-attachments/assets/6f13e1f7-74fe-4158-a66e-0b17660a378a" />
-<img width="40%" alt="Enchanted Harness" src="https://github.com/user-attachments/assets/c8df64d6-c12b-4d78-a59d-9345eeb97dd7" />
+<img width="45%" alt="Harness in Enchanting Table" src="https://github.com/user-attachments/assets/6f13e1f7-74fe-4158-a66e-0b17660a378a" />
+<img width="45%" alt="Enchanted Harness" src="https://github.com/user-attachments/assets/c8df64d6-c12b-4d78-a59d-9345eeb97dd7" />
 
 > [!NOTE]
 > Only harnesses crafted after enabling this data pack will be enchantable in an enchanting table.
