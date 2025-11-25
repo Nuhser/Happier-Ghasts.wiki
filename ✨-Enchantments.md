@@ -16,12 +16,12 @@ This enchantment comes in three levels and speeds up your Happy Ghast if it wear
 
 Each level grants a speed boost of 25% of the base speed. Therefore, a Happy Ghast wearing a harness which is enchanted with **Aerodynamic III** flies with **175% of its normal speed**.
 
-| Level | Ghast Flying Speed |
-| :---: | ------------------ |
-| 0     | 0.05               |
-| 1     | 0.0625 (*+25%*)    |
-| 2     | 0.075  (*+50%*)    |
-| 3     | 0.0875 (*+75%*)    |
+| Level | Ghast's Flying Speed |
+| :---: | -------------------- |
+| 0     | 0.05                 |
+| 1     | 0.0625 (*+25%*)      |
+| 2     | 0.075  (*+50%*)      |
+| 3     | 0.0875 (*+75%*)      |
 
 ### Obtaining
 
@@ -30,3 +30,19 @@ If the *Villager Trade Rebalance* experiment is active in your world, this encha
 
 ## Greedy
 
+### Effect
+
+This enchantment comes in two levels. It increases the range inside which the Happy Ghast can be tempted with snow balls.
+
+Each level increases the range by 5 blocks. This makes the maximum tempting range **26 blocks**.
+
+| Level | Ghast's Tempting Range |
+| :---: | ---------------------- |
+| 0     | 16                     |
+| 1     | 21                     |
+| 2     | 26                     |
+
+### Obtaining
+
+This enchantment can be bought from villagers or enchanted onto harnesses and books using an enchanting table. It is also possible to find loot chest containing a book enchanted with Aerodynamic.<br/>
+If the *Villager Trade Rebalance* experiment is active in your world, this enchantment will be sold by **Snow Villagers** as a **common** trade.
