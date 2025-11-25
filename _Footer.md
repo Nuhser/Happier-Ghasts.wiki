@@ -1,0 +1,1 @@
+Visit the data pack's page on [Modrinth](https://modrinth.com/datapack/nuhser-happier-ghasts).
