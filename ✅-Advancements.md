@@ -3,7 +3,7 @@
 This advancement is a follow-up to the vanilla advancement [*Stay Hydrated!*](https://minecraft.wiki/w/Advancement#Husbandry).\
 You can get it by riding a Happy Ghast which is wearing a harness that was enchanted with Aerodynamic III.
 
-<img width="50%" alt="Vapor Velocity Advancement" src="https://github.com/user-attachments/assets/6264fcdc-bf1e-435c-8ac0-3cbb87bfdb8b" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/7f1249ad-d871-470d-a8da-232e173ae524" />
 
 ## Radiant Rider
 
@@ -16,4 +16,7 @@ You can get it by riding a Happy Ghast which is wearing a harness that was encha
 
 This advancement is a child of the advancement [*Vapor Velocity*](#vapor-velocity).\
 You can get it by riding a Happy Ghast wearing a harness that is enchanted with Aerodynamic III, Greedy II and one of the protection enchantments at level 4.
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/5befd0bb-76a1-40d5-ba7b-f98c6cdbb245" />
+
 </details>
