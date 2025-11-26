@@ -1,4 +1,4 @@
-This data pack improves Happy Ghasts by adding enchantments for their harnesses.<br/>
+This data pack improves Happy Ghasts by adding enchantments for their harnesses.\
 There's a resource pack available as well which provides English and German translations for the content from the data pack. If the resource pack isn't used, the texts will default to English.
 
 You can find the latest release of both, the data and resource pack, [here](https://github.com/Nuhser/Happier-Ghasts/releases/latest) or on [Modrinth](https://modrinth.com/datapack/nuhser-happier-ghasts/versions).

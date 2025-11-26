@@ -25,7 +25,7 @@ Each level grants a speed boost of 25% of the base speed. Therefore, a Happy Gha
 
 ### Obtaining
 
-This enchantment can be bought from villagers or enchanted onto harnesses and books using an enchanting table. It is also possible to find loot chest containing a book enchanted with Aerodynamic.<br/>
+This enchantment can be bought from villagers or enchanted onto harnesses and books using an enchanting table. It is also possible to find loot chest containing a book enchanted with Aerodynamic.\
 If the *Villager Trade Rebalance* experiment is active in your world, this enchantment will be sold by **Plains Villagers** as a **common** trade.
 
 ## Greedy
@@ -44,7 +44,7 @@ Each level increases the range by 5 blocks. This makes the maximum tempting rang
 
 ### Obtaining
 
-This enchantment can be bought from villagers or enchanted onto harnesses and books using an enchanting table. It is also possible to find loot chest containing a book enchanted with Aerodynamic.<br/>
+This enchantment can be bought from villagers or enchanted onto harnesses and books using an enchanting table. It is also possible to find loot chest containing a book enchanted with Aerodynamic.\
 If the *Villager Trade Rebalance* experiment is active in your world, this enchantment will be sold by **Snow Villagers** as a **common** trade.
 
 ## Harness Protection
