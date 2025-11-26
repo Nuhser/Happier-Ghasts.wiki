@@ -46,3 +46,57 @@ Each level increases the range by 5 blocks. This makes the maximum tempting rang
 
 This enchantment can be bought from villagers or enchanted onto harnesses and books using an enchanting table. It is also possible to find loot chest containing a book enchanted with Aerodynamic.<br/>
 If the *Villager Trade Rebalance* experiment is active in your world, this enchantment will be sold by **Snow Villagers** as a **common** trade.
+
+## Harness Protection
+
+> [!IMPORTANT]
+> This enchantment is **mutually exclusive** with *Harness Blast Protection*, *Harness Fire Protection* and *Harness Projectile Protection*.
+
+### Effect
+
+This enchantment comes in **4 levels**. It works like its [equivalent for player armor](https://minecraft.wiki/w/Protection). It reduces the damage taken by the Happy Ghast by **4% per level**, for a maximum of 16% at level 4.
+
+### Obtaining
+
+The enchantment can be enchanted onto harnesses and books in the enchanting table.
+
+## Harness Blast Protection
+
+> [!IMPORTANT]
+> This enchantment is **mutually exclusive** with *Harness Protection*, *Harness Fire Protection* and *Harness Projectile Protection*.
+
+### Effect
+
+This enchantment comes in **4 levels**. It works like its [equivalent for player armor](https://minecraft.wiki/w/Blast_Protection). It reduces the damage taken from explosions by **8% per level**, for a maximum of 32% at level 4.
+It reduces the knockback inflicted by explosions, wind charges, ... by **15% per level**.
+
+### Obtaining
+
+The enchantment can be enchanted onto harnesses and books in the enchanting table.
+
+## Harness Fire Protection
+
+> [!IMPORTANT]
+> This enchantment is **mutually exclusive** with *Harness Protection*, *Harness Blast Protection* and *Harness Projectile Protection*.
+
+### Effect
+
+This enchantment comes in **4 levels**. It works like its [equivalent for player armor](https://minecraft.wiki/w/Fire_Protection). It reduces the damage taken from burning by **8% per level**, for a maximum of 32% at level 4.
+The enchantment also reduces the time that the Happy Ghast stays on fire by **15% per level**.
+
+### Obtaining
+
+The enchantment can be enchanted onto harnesses and books in the enchanting table.
+
+## Harness Projectile Protection
+
+> [!IMPORTANT]
+> This enchantment is **mutually exclusive** with *Harness Protection*, *Harness Blast Protection* and *Harness Fire Protection*.
+
+### Effect
+
+This enchantment comes in **4 levels**. It works like its [equivalent for player armor](https://minecraft.wiki/w/Projectile_Protection). It reduces the damage taken from being hit by a projectile by **8% per level**, for a maximum of 32% at level 4.
+
+### Obtaining
+
+The enchantment can be enchanted onto harnesses and books in the enchanting table.
