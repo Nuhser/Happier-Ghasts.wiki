@@ -12,7 +12,7 @@ You can get it by riding a Happy Ghast which is wearing a harness that was encha
 > Don't read the description if you don't want to see spoilers on how the get it.
 
 <details>
-<summary>Open Description</summary>
+<summary>Open Description (⚠️SPOILERS⚠️)</summary>
 
 This advancement is a child of the advancement [*Vapor Velocity*](#vapor-velocity).\
 You can get it by riding a Happy Ghast wearing a harness that is enchanted with Aerodynamic III, Greedy II and one of the protection enchantments at level 4.
